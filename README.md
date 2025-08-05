@@ -93,4 +93,4 @@ console.log(isPalindrome('anita lava la tina'));  // true
 
 ## 📄 Licencia
 
-Este proyecto está bajo la Licencia MIT. 
+Este proyecto está bajo la Licencia MIT.
